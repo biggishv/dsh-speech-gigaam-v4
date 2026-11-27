@@ -1,0 +1,11 @@
+# Runtime dependencies for the GigaAM-v4 Python worker (gigaam_server.py).
+# PyTorch is installed separately: requirements-cuda.txt (NVIDIA, CUDA 12.1) or
+# requirements-cpu.txt (CPU-only). Both of those files include this one with -r.
+transformers==4.57.6
+omegaconf==2.4.0
+sentencepiece==0.2.3
+soundfile==0.14.0
+numpy==2.5.5
+huggingface-hub==0.36.2
+tokenizers==0.22.2
+safetensors==0.8.0

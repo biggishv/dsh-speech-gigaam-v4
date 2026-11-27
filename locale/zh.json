@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GigaAM-v4 语音听写",
+    "description": "面向 DSH 语音输入的本地语音识别插件：GigaAM-v4 RNN-T 在本机 GPU 或 CPU 上运行，把录音转成带标点的文字。在 Plugins → Add plugin 中安装，然后在 Settings → Voice input 中选择 GigaAM-v4 RNN-T (local GPU)。首次使用需要约 2.5 GB 的依赖和 486 MB 的模型。音频和识别结果都留在本机，不会上传。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

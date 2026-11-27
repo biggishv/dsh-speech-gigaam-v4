@@ -1,0 +1,20 @@
+# Local GigaAM-v4 (RNN-T) speech-to-text provider for the DeepSeek Harness
+# voice input bundle: registers provider `gigaam-v4` in the `speechToText`
+# service, next to the shipped providers.
+#
+# Machine-specific paths are deliberately NOT hardcoded here: the plugin
+# resolves a Python interpreter by itself (config.pythonPath, then the
+# GIGAAM_PYTHON environment variable, then the venv created by setup.ps1 /
+# setup.sh, then `python` from PATH) and downloads the model on first use when
+# it is missing. Override any default below in the plugin row's config.
+- insert:
+    - id: speech-to-text-gigaam-v4
+      name: 'dsh-speech-gigaam-v4'
+      config:
+        providerId: gigaam-v4
+        name: 'GigaAM-v4 RNN-T (local GPU)'
+        device: cuda
+        fp16Encoder: true
+        autoDownloadModel: true
+        defaultLanguage: 'ru'
+        languages: ['auto', 'ru', 'en']

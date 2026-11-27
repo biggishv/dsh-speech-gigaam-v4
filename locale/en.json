@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GigaAM-v4 dictation",
+    "description": "A local speech recognition provider for DSH (DeepSeek Harness) voice input: GigaAM-v4 RNN-T runs on your own GPU or CPU and returns punctuated text. Install it from Plugins → Add plugin, then pick it in Settings → Voice input. The first run costs about 2.5 GB of dependencies and a 486 MB model download. Audio never leaves the machine.",
+    "detail": "docs/DETAIL.md"
+  }
+}

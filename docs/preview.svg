@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <defs>
+    <linearGradient id="gigaamPreviewMic" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f6f9e"/>
+      <stop offset="1" stop-color="#247bbf"/>
+    </linearGradient>
+  </defs>
+  <!-- microphone -->
+  <path d="M128.6 101.9A55.2 55.2 0 0 1 128.6 166.9" fill="none" stroke="#6fa8d6" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M146.3 98.4A72 72 0 0 1 146.3 170.4" fill="none" stroke="#6fa8d6" stroke-width="4.5" stroke-linecap="round"/>
+  <rect x="66" y="103" width="36" height="63" rx="18" fill="url(#gigaamPreviewMic)"/>
+  <path d="M48 142.8A36 36 0 0 0 120 142.8" fill="none" stroke="#2f6f9e" stroke-width="9" stroke-linecap="round"/>
+  <path d="M84 177V201.6" fill="none" stroke="#2f6f9e" stroke-width="8.5" stroke-linecap="round"/>
+  <path d="M53.4 201.6H114.6" fill="none" stroke="#2f6f9e" stroke-width="9" stroke-linecap="round"/>
+  <!-- waveform -->
+  <rect x="182" y="135" width="12" height="30" rx="6" fill="#6fa8d6"/>
+  <rect x="202" y="122" width="12" height="56" rx="6" fill="#247bbf"/>
+  <rect x="222" y="102" width="12" height="96" rx="6" fill="#2f6f9e"/>
+  <rect x="242" y="90" width="12" height="120" rx="6" fill="#247bbf"/>
+  <rect x="262" y="100" width="12" height="100" rx="6" fill="#2f6f9e"/>
+  <rect x="282" y="120" width="12" height="60" rx="6" fill="#247bbf"/>
+  <rect x="302" y="133" width="12" height="34" rx="6" fill="#6fa8d6"/>
+  <!-- link dots -->
+  <circle cx="324" cy="150" r="3" fill="#6fa8d6"/>
+  <circle cx="335" cy="150" r="3" fill="#6fa8d6"/>
+  <circle cx="346" cy="150" r="3" fill="#6fa8d6"/>
+  <!-- chip -->
+  <rect x="356" y="107" width="22" height="10" rx="4" fill="#6fa8d6"/>
+  <rect x="356" y="145" width="22" height="10" rx="4" fill="#6fa8d6"/>
+  <rect x="356" y="183" width="22" height="10" rx="4" fill="#6fa8d6"/>
+  <rect x="502" y="107" width="22" height="10" rx="4" fill="#6fa8d6"/>
+  <rect x="502" y="145" width="22" height="10" rx="4" fill="#6fa8d6"/>
+  <rect x="502" y="183" width="22" height="10" rx="4" fill="#6fa8d6"/>
+  <rect x="378" y="86" width="124" height="128" rx="20" fill="none" stroke="#2f6f9e" stroke-width="4.5"/>
+  <rect x="424" y="134" width="32" height="32" rx="9" fill="none" stroke="#247bbf" stroke-width="4"/>
+  <circle cx="440" cy="150" r="5" fill="#247bbf"/>
+  <!-- output dots -->
+  <circle cx="532" cy="150" r="2.5" fill="#6fa8d6"/>
+  <circle cx="540" cy="150" r="2.5" fill="#6fa8d6"/>
+  <!-- text lines -->
+  <rect x="546" y="114" width="50" height="10" rx="5" fill="#247bbf"/>
+  <rect x="546" y="135" width="36" height="10" rx="5" fill="#8a94a6"/>
+  <rect x="546" y="156" width="44" height="10" rx="5" fill="#8a94a6"/>
+  <rect x="546" y="177" width="32" height="10" rx="5" fill="#6fa8d6"/>
+</svg>

@@ -1,0 +1,60 @@
+{
+  "name": "dsh-speech-gigaam-v4",
+  "version": "1.0.0",
+  "description": "Local GigaAM-v4 RNN-T speech-to-text provider for the DeepSeek Harness voice input bundle (Russian and English, GPU optional)",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "speech-to-text",
+    "asr",
+    "gigaam",
+    "russian",
+    "local",
+    "cuda"
+  ],
+  "license": "MIT",
+  "author": "Vitaly",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "gigaam_server.py",
+    "cordis.patch.yml",
+    "requirements.txt",
+    "requirements-cuda.txt",
+    "requirements-cpu.txt",
+    "setup.ps1",
+    "setup.sh",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.ru.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "*"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/schemastery": {
+      "optional": true
+    }
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
