@@ -16,6 +16,14 @@
   ],
   "license": "MIT",
   "author": "Vitaly",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/biggishv/dsh-speech-gigaam-v4.git"
+  },
+  "bugs": {
+    "url": "https://github.com/biggishv/dsh-speech-gigaam-v4/issues"
+  },
+  "homepage": "https://github.com/biggishv/dsh-speech-gigaam-v4#readme",
   "type": "module",
   "main": "index.js",
   "exports": {
