@@ -310,7 +310,7 @@ printf '  python : %s (%s)\n' "$FOUND_PYTHON" "$FOUND_VERSION"
 printf '\n%sNext steps:%s\n' "$CYAN" "$RESET"
 printf '  1. Install this plugin bundle into DeepSeek Harness, for example:\n'
 printf '       dsh plugin --profile desktop add link:<absolute-path-to-this-folder>\n'
-printf '     (or install the published npm package once it is available).\n'
+printf '     (or open Plugins -> Add plugin in DSH and pick this folder).\n'
 printf '  2. Enable the official bundle @deepseek-ai/dsh-experimental-voice-input-bundle in DSH.\n'
 printf '  3. Open Settings -> Voice input and select the "GigaAM-v4 RNN-T (local GPU)" provider.\n'
 printf '\n%sNote:%s if DSH sandboxes file access, set hfCache and workDir in the provider settings\n' "$YELLOW" "$RESET"

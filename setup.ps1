@@ -329,7 +329,7 @@ Write-Host ''
 Write-Host 'Next steps:' -ForegroundColor Cyan
 Write-Host '  1. Install this plugin bundle into DeepSeek Harness, for example:'
 Write-Host '       dsh plugin --profile desktop add link:<absolute-path-to-this-folder>'
-Write-Host '     (or install the published npm package once it is available).'
+Write-Host '     (or open Plugins -> Add plugin in DSH and pick this folder).'
 Write-Host '  2. Enable the official bundle @deepseek-ai/dsh-experimental-voice-input-bundle in DSH.'
 Write-Host '  3. Open Settings -> Voice input and select the "GigaAM-v4 RNN-T (local GPU)" provider.'
 Write-Host ''
